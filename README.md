@@ -1,4 +1,4 @@
-sudo pacman -S plasma-desktop plasma-login-manager plasma-nm plasma-pa yay qbittorrent vlc dolphin konsole steam kate kde-gtk-config inter-font ark unzip unrar flatpak partitionmanager libheif openssh mullvad-vpn tuned-cachy tuned-cachy-ppd
+sudo pacman -S plasma-desktop plasma-login-manager plasma-nm plasma-pa yay qbittorrent vlc dolphin konsole steam kate kde-gtk-config inter-font ark unzip unrar flatpak partitionmanager libheif openssh mullvad-vpn tuned-cachy tuned-cachy-ppd kscreen
 
 
 sudo nano /etc/default/limine
@@ -14,6 +14,7 @@ sudo systemctl enable --now mullvad-daemon.service
 
 sudo systemctl enable plasmalogin.service
 
+
 sudo reboot
 
 do cachy hello stuff
@@ -23,6 +24,9 @@ change settings like login and lock, change theme to union
 do window rules and shortcut imports and add virtual desktops
 
 change font to inter
+
+sudo ln -sf /run/systemd/resolve/stub-resolv.conf /etc/resolv.conf
+
 
 sudo sed -i 's/^#\?DefaultTimeoutStopSec=.*/DefaultTimeoutStopSec=5s/' /etc/systemd/system.conf
 
