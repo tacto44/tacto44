@@ -41,10 +41,15 @@ balooctl6 purge
 
 systemctl --user mask kde-baloo.service
 
+echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"' >> ~/.bashrc
 
-yay --devel --save
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
-yay -S kei --mflags="--nocheck"
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+
+brew install rhoopr/kei/kei
+
+
 
 install curseforge
 
