@@ -1,4 +1,4 @@
-sudo pacman -S plasma-desktop plasma-login-manager plasma-nm plasma-pa yay qbittorrent vlc dolphin konsole steam kate kde-gtk-config inter-font ark unzip unrar flatpak partitionmanager libheif openssh mullvad-vpn tuned-cachy tuned-cachy-ppd kscreen
+sudo pacman -S plasma-desktop plasma-login-manager plasma-nm plasma-pa paru qbittorrent vlc dolphin konsole steam kate kde-gtk-config inter-font ark unzip unrar flatpak partitionmanager libheif openssh mullvad-vpn tuned-cachy tuned-cachy-ppd kscreen
 
 
 sudo nano /etc/default/limine
@@ -46,7 +46,5 @@ yay --devel --save
 
 yay -S kei --mflags="--nocheck"
 
-
-yay -S curseforge
-
+install curseforge
 
