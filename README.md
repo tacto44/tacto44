@@ -27,6 +27,8 @@ change font to inter
 
 change start menu to not show new apps
 
+change colour profile in kscreen
+
 
 have taskbar be this order - settings packageinstaller dolphin firefox kwi steam
 
