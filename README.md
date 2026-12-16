@@ -66,5 +66,5 @@ install curseforge
 
 curseforge to favourites
 
-install steam, games etc
+install steam, games etc, sign into all sites
 
