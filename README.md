@@ -1,4 +1,4 @@
-sudo pacman -S plasma-desktop plasma-login-manager plasma-nm plasma-pa paru qbittorrent vlc dolphin konsole steam kate kde-gtk-config inter-font ark unzip unrar flatpak partitionmanager libheif openssh mullvad-vpn tuned-cachy tuned-cachy-ppd kscreen
+sudo pacman -S plasma-desktop plasma-login-manager plasma-nm plasma-pa paru qbittorrent vlc dolphin kwi steam kate kde-gtk-config inter-font ark unzip unrar flatpak partitionmanager libheif openssh mullvad-vpn tuned-cachy tuned-cachy-ppd kscreen xdg-terminal-exec
 
 
 sudo nano /etc/default/limine
@@ -25,6 +25,11 @@ do window rules and shortcut imports and add virtual desktops
 
 change font to inter
 
+change start menu to not show new apps
+
+
+have taskbar be this order - settings packageinstaller dolphin firefox kwi steam
+
 sudo ln -sf /run/systemd/resolve/stub-resolv.conf /etc/resolv.conf
 
 
@@ -49,7 +54,15 @@ eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 
 brew install rhoopr/kei/kei
 
+mkdir -p ~/.config
 
+echo "org.kde.kwi.desktop" > ~/.config/xdg-terminals.list
+
+ssh mc@192.168.1.165
 
 install curseforge
+
+curseforge to favourites
+
+install steam, games etc
 
