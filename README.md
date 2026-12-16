@@ -1,4 +1,4 @@
-sudo pacman -S plasma-desktop plasma-login-manager plasma-nm plasma-pa paru qbittorrent vlc dolphin kwi steam kate kde-gtk-config inter-font ark unzip unrar flatpak partitionmanager libheif openssh mullvad-vpn tuned-cachy tuned-cachy-ppd kscreen xdg-terminal-exec
+sudo pacman -S plasma-desktop plasma-login-manager plasma-nm plasma-pa paru qbittorrent vlc dolphin kwi steam kate kde-gtk-config inter-font ark unzip unrar flatpak partitionmanager libheif openssh mullvad-vpn tuned-cachy tuned-cachy-ppd kscreen xdg-terminal-exec protonup-qt
 
 
 sudo nano /etc/default/limine
