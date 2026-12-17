@@ -17,6 +17,12 @@ sudo systemctl enable plasmalogin.service
 
 sudo reboot
 
+mkdir -p ~/.config && nano ~/.config/xdg-terminals.list
+
+add org.kde.kwi.desktop to the list at the top under the first hash
+
+echo "org.kde.kwi.desktop" > ~/.config/kde-xdg-terminals.list
+
 do cachy hello stuff
 
 change settings like login and lock, change theme to union
