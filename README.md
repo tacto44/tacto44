@@ -1,4 +1,4 @@
-sudo pacman -S plasma-desktop plasma-login-manager plasma-nm plasma-pa paru qbittorrent dolphin ghostty steam kate kde-gtk-config inter-font ark unzip unrar flatpak partitionmanager libheif openssh mullvad-vpn tuned-cachy tuned-cachy-ppd kscreen xdg-terminal-exec cachyos-firefox-settings haruna cachy-update proton-cachyos-slr ttf-jetbrains-mono
+sudo pacman -S plasma-desktop plasma-login-manager plasma-nm plasma-pa paru qbittorrent dolphin ghostty steam kate kde-gtk-config inter-font ark unzip unrar flatpak partitionmanager libheif openssh mullvad-vpn tuned-cachy tuned-cachy-ppd kscreen cachyos-firefox-settings haruna cachy-update proton-cachyos-slr 
 
 
 sudo nano /etc/default/limine
