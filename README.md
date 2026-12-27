@@ -17,11 +17,12 @@ sudo systemctl enable plasmalogin.service
 
 sudo reboot
 
-mkdir -p ~/.config && nano ~/.config/xdg-terminals.list
+mkdir -p ~/.config
 
-add org.kde.kwi.desktop to the list at the top under the first hash
+printf '%s\n' 'org.kde.kwi.desktop' > ~/.config/xdg-terminals.list
 
-echo "org.kde.kwi.desktop" > ~/.config/kde-xdg-terminals.list
+pacman -Qi xdg-terminal-exec || sudo pacman -S xdg-terminal-exec
+xdg-terminal-exec --print-cmd
 
 do cachy hello stuff
 
