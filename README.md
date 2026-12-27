@@ -17,12 +17,6 @@ sudo systemctl enable plasmalogin.service
 
 sudo reboot
 
-mkdir -p ~/.config
-
-printf '%s\n' 'org.kde.kwi.desktop' > ~/.config/xdg-terminals.list
-
-pacman -Qi xdg-terminal-exec || sudo pacman -S xdg-terminal-exec
-xdg-terminal-exec --print-cmd
 
 do cachy hello stuff
 
@@ -63,9 +57,6 @@ eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 
 brew install rhoopr/kei/kei
 
-mkdir -p ~/.config
-
-echo "org.kde.kwi.desktop" > ~/.config/xdg-terminals.list
 
 ssh mc@192.168.1.165
 
