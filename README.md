@@ -31,7 +31,16 @@ change start menu to not show new apps
 change colour profile in kscreen
 
 
-have taskbar be this order - settings packageinstaller dolphin firefox kwi steam
+have taskbar be this order - settings packageinstaller dolphin firefox ghostty steam
+
+nano ~/.config/ghostty/config.ghostty
+
+add these lines to the very bottom of the file
+
+font-size = 11
+window-width = 153
+window-height = 33
+scrollbar = never
 
 sudo ln -sf /run/systemd/resolve/stub-resolv.conf /etc/resolv.conf
 
