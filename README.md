@@ -48,20 +48,12 @@ chsh -s /usr/bin/fish
 
 above requires logout to take affect
 
-sudo ln -sf /run/systemd/resolve/stub-resolv.conf /etc/resolv.conf
-
-
-sudo sed -i 's/^#\?DefaultTimeoutStopSec=.*/DefaultTimeoutStopSec=5s/' /etc/systemd/system.conf
-
-sudo sed -i 's/^#\?DefaultTimeoutStopSec=.*/DefaultTimeoutStopSec=5s/' /etc/systemd/user.conf
-
-
-sudo sed -i 's/^#\?SystemMaxUse=.*/SystemMaxUse=200M/' /etc/systemd/journald.conf
-
-balooctl6 disable
-
-balooctl6 purge
-
+sudo ln -sf /run/systemd/resolve/stub-resolv.conf /etc/resolv.conf && \
+sudo sed -i 's/^#\?DefaultTimeoutStopSec=.*/DefaultTimeoutStopSec=5s/' /etc/systemd/system.conf && \
+sudo sed -i 's/^#\?DefaultTimeoutStopSec=.*/DefaultTimeoutStopSec=5s/' /etc/systemd/user.conf && \
+sudo sed -i 's/^#\?SystemMaxUse=.*/SystemMaxUse=200M/' /etc/systemd/journald.conf && \
+balooctl6 disable && \
+balooctl6 purge && \
 systemctl --user mask kde-baloo.service
 
 echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"' >> ~/.bashrc
