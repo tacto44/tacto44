@@ -1,3 +1,5 @@
+curl -fsSL https://raw.githubusercontent.com/tacto44/tacto44/master/install.sh | fish
+
 sudo pacman -S plasma-desktop plasma-login-manager plasma-nm plasma-pa paru qbittorrent dolphin ghostty steam kate kde-gtk-config inter-font ark unzip unrar flatpak partitionmanager libheif openssh mullvad-vpn power-profiles-daemon kscreen cachyos-firefox-settings haruna cachy-update proton-cachyos-slr koko kwalletmanager kwallet-pam fish nicotine+
 
 
