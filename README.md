@@ -1,8 +1,7 @@
-sudo pacman -S plasma-desktop plasma-login-manager plasma-nm plasma-pa paru qbittorrent dolphin ghostty steam kate kde-gtk-config inter-font ark unzip unrar flatpak partitionmanager libheif openssh mullvad-vpn tuned-cachy tuned-cachy-ppd kscreen cachyos-firefox-settings haruna cachy-update proton-cachyos-slr koko kwalletmanager kwallet-pam
+sudo pacman -S plasma-desktop plasma-login-manager plasma-nm plasma-pa paru qbittorrent dolphin ghostty steam kate kde-gtk-config inter-font ark unzip unrar flatpak partitionmanager libheif openssh mullvad-vpn power-profiles-daemon kscreen cachyos-firefox-settings haruna cachy-update proton-cachyos-slr koko kwalletmanager kwallet-pam
 
 
 sudo nano /etc/default/limine
-
 
 add the acpi into the cmdline
 
@@ -70,6 +69,14 @@ echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"' >> ~/.bashrc
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+
+mkdir -p ~/.config/fish
+
+nano ~/.config/fish/config.fish
+
+eval (/home/linuxbrew/.linuxbrew/bin/brew shellenv)
+
+add the above line into the config
 
 brew install rhoopr/kei/kei
 
