@@ -39,11 +39,15 @@ add these lines to the very bottom of the file
 
 font-size = 11
 
-window-width = 153
+window-width = 130
 
-window-height = 33
+window-height = 32
 
 scrollbar = never
+
+chsh -s /usr/bin/fish
+
+above requires logout to take affect
 
 sudo ln -sf /run/systemd/resolve/stub-resolv.conf /etc/resolv.conf
 
