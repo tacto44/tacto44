@@ -46,6 +46,8 @@ scrollbar = never
 
 chsh -s /usr/bin/fish
 
+copy config.jsonc into the .config/fastfetch folder
+
 above requires logout to take affect
 
 sudo ln -sf /run/systemd/resolve/stub-resolv.conf /etc/resolv.conf && \
