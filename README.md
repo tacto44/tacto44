@@ -1,15 +1,13 @@
 curl -fsSL https://raw.githubusercontent.com/tacto44/tacto44/master/install.sh | fish
 
-
+sudo pacman -S spectacle
 
 sudo reboot
 
 
 do cachy hello stuff
 
-run the plasma script for theming, place the folder from external drive into home folder
 
-~/plasma-soft-theme-backup/restore.sh
 
 change settings like login and lock, change theme to union
 
